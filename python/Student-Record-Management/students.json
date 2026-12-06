@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "apeksha",
+        "course": "mca",
+        "marks": 94.0
+    },
+    {
+        "id": 2,
+        "name": "sakshi",
+        "course": "msc",
+        "marks": 93.0
+    }
+]
